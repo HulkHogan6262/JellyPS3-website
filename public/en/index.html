@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JellyPS3, a Jellyfin client for PlayStation 3</title>
+  <meta name="description" content="A native, open source, unofficial Jellyfin client for PlayStation 3 consoles with HEN or CFW. First alpha, version 0.9.8.">
+  <link rel="canonical" href="https://jellyps3.hh6262.fr/en/">
+  <link rel="alternate" hreflang="fr" href="https://jellyps3.hh6262.fr/">
+  <link rel="alternate" hreflang="en" href="https://jellyps3.hh6262.fr/en/">
+  <link rel="alternate" hreflang="x-default" href="https://jellyps3.hh6262.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JellyPS3">
+  <meta property="og:title" content="JellyPS3, a Jellyfin client for PlayStation 3">
+  <meta property="og:description" content="A native, open source, unofficial Jellyfin client for PlayStation 3 consoles with HEN or CFW. First alpha, version 0.9.8.">
+  <meta property="og:url" content="https://jellyps3.hh6262.fr/en/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://jellyps3.hh6262.fr/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JellyPS3: Bring Jellyfin to your PlayStation 3">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1B1236">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/touch.png">
+  <link rel="preload" href="/assets/fonts/NotoSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" type="module"></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <a class="skip" href="#contenu">Skip to content</a>
+
+  <header class="status">
+    <button class="motion" type="button" hidden data-stop="Stop the waves" data-start="Move the waves"></button>
+    <nav class="lang" aria-label="Language">
+      <a href="/" lang="fr" hreflang="fr">Français</a>
+      <a href="/en/" lang="en" hreflang="en" aria-current="page">English</a>
+    </nav>
+    <span class="clock" aria-hidden="true" hidden></span>
+  </header>
+
+  <nav class="bar" aria-label="Sections">
+    <ul>
+      <li><a href="#accueil"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#home"/></svg><span>Home</span></a></li>
+      <li><a href="#captures"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#screens"/></svg><span>Screenshots</span></a></li>
+      <li><a href="#fonctions"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#features"/></svg><span>Features</span></a></li>
+      <li><a href="#prerequis"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#needs"/></svg><span>You need</span></a></li>
+      <li><a href="#installation"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#install"/></svg><span>Install</span></a></li>
+      <li><a href="#limites"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#limits"/></svg><span>Limits</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <img class="jelly" src="/assets/jelly.svg" width="500" height="556" alt="">
+      <h1>JellyPS3</h1>
+      <p class="slogan">Bring Jellyfin to your PlayStation 3</p>
+      <p class="about">A native, open source, unofficial Jellyfin client, to watch the films and series of your server on a PS3 with HEN or CFW.</p>
+      <p class="alpha">First alpha: tested on a single console</p>
+      <div class="actions">
+        <a class="row main" href="https://github.com/HulkHogan6262/JellyPS3/releases"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#install"/></svg>Download 0.9.8</a>
+        <a class="row" href="https://github.com/HulkHogan6262/JellyPS3"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#code"/></svg>Source code on GitHub</a>
+      </div>
+    </section>
+
+    <section id="captures">
+      <h2>Screenshots</h2>
+      <p class="lead">The real interface, captured with the PC build of the same code. Demo content: the posters are generated.</p>
+      <div class="shots">
+      <figure>
+        <a href="/assets/img/home-en-1920.webp"><img src="/assets/img/home-en-960.webp" srcset="/assets/img/home-en-960.webp 960w, /assets/img/home-en-1920.webp 1920w" sizes="(max-width: 900px) 92vw, 1100px" width="1920" height="1080" loading="lazy" alt="JellyPS3 home page: two libraries, Films and Series, then a row of three films to resume."></a>
+        <figcaption>Home: libraries and films to resume</figcaption>
+      </figure>
+      <figure>
+        <a href="/assets/img/library-en-1920.webp"><img src="/assets/img/library-en-960.webp" srcset="/assets/img/library-en-960.webp 960w, /assets/img/library-en-1920.webp 1920w" sizes="(max-width: 900px) 92vw, 540px" width="1920" height="1080" loading="lazy" alt="Films library: a grid of demo posters, the first one selected."></a>
+        <figcaption>A library</figcaption>
+      </figure>
+      <figure>
+        <a href="/assets/img/welcome-en-1920.webp"><img src="/assets/img/welcome-en-960.webp" srcset="/assets/img/welcome-en-960.webp 960w, /assets/img/welcome-en-1920.webp 1920w" sizes="(max-width: 900px) 92vw, 540px" width="1920" height="1080" loading="lazy" alt="Welcome screen: a choice between English and Français."></a>
+        <figcaption>First start</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section id="fonctions">
+      <h2>What it does</h2>
+      <ul class="items">
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#features"/></svg><h3>Films and series in 720p and 1080p</h3><p>From your own Jellyfin server, on the TV your console is plugged into.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#convert"/></svg><h3>H.264 played directly, the rest converted</h3><p>The console plays H.264 up to 1080p, 30 frames per second and 20&nbsp;Mbit/s by default. HEVC, AV1, 4K, HDR and the others are converted by the server.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#library"/></svg><h3>Your libraries, and where you left off</h3><p>Home page, libraries, search and posters. Your position is shared with your other Jellyfin apps.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#subs"/></svg><h3>Audio language and subtitles</h3><p>Pick them during the film.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#next"/></svg><h3>Next episode by itself</h3><p>With a server plugin such as Intro Skipper (Jellyfin 10.10 or later), intros and credits can be skipped too.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#lock"/></svg><h3>Quick Connect and HTTPS</h3><p>Sign in with a code or a password. TLS 1.2 and 1.3, certificates always checked.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#pad"/></svg><h3>All from the controller</h3><p>Interface in English and French.</p></li>
+      </ul>
+    </section>
+
+    <section id="prerequis">
+      <h2>What you need</h2>
+      <ul class="items">
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#console"/></svg><h3>A PS3 with HEN or a CFW</h3><p>A console with the official firmware alone cannot run JellyPS3. Only HEN was tried.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#server"/></svg><h3>A Jellyfin server</h3><p>Tested with version 12.4. Older versions may work but were not tried.</p></li>
+      <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#network"/></svg><h3>A network, wired if you can</h3><p>Wi-Fi was not tried. Outside your local network, the server needs an HTTPS address with a valid certificate.</p></li>
+      </ul>
+    </section>
+
+    <section id="installation">
+      <h2>Installation</h2>
+      <ol class="items">
+      <li><span class="n" aria-hidden="true">1</span><h3>Download the <code>.pkg</code></h3><p>It is on the <a href="https://github.com/HulkHogan6262/JellyPS3/releases">releases page</a>, on GitHub.</p></li>
+      <li><span class="n" aria-hidden="true">2</span><h3>Copy it to a USB drive</h3><p>The drive must be FAT32, with the file at its root.</p></li>
+      <li><span class="n" aria-hidden="true">3</span><h3>Install it on the console</h3><p>Enable HEN first if you use it, then open <span class="menu-path">Package Manager &gt; Install Package Files</span>.</p></li>
+      </ol>
+      <p class="guide"><a href="https://github.com/HulkHogan6262/JellyPS3/blob/main/docs/INSTALL.md">Read the full guide</a></p>
+    </section>
+
+    <section id="limites">
+      <h2>Known limits</h2>
+      <p class="lead">This is an alpha. Here is what is unproven, and what is missing.</p>
+      <dl class="info">
+      <div><dt>Tested on</dt><dd>One single PS3, with HEN, on a wired network.</dd></div>
+      <div><dt>Never tried on a console</dt><dd><ul><li>CFW</li><li>Wi-Fi</li><li>Picture subtitles (Blu-ray, DVD)</li><li>Playing for several hours</li><li>H.264 known to be above 10&nbsp;Mbit/s</li></ul></dd></div>
+      <div><dt>RPCS3 emulator</dt><dd>What works in RPCS3 does not necessarily work on a PS3.</dd></div>
+      <div><dt>Sound</dt><dd>Stereo only.</dd></div>
+      <div><dt>Not there</dt><dd><ul><li>Music and photos</li><li>Live TV</li><li>IPv6</li><li>Downloads to watch offline</li></ul></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>Free software under the <a href="https://github.com/HulkHogan6262/JellyPS3/blob/main/LICENSE">GPL-3.0-or-later</a> licence. <a href="https://github.com/HulkHogan6262/JellyPS3">See the source</a>.</p>
+    <p>Unofficial project, not affiliated with Jellyfin or Sony Interactive Entertainment.</p>
+  </footer>
+
+  <p class="hint" aria-hidden="true"><kbd>←</kbd> <kbd>→</kbd> Change section</p>
+</body>
+</html>
